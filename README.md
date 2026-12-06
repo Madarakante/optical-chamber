@@ -44,4 +44,4 @@ The STEP model is on GitHub. Grab it there if you want to open it, measure it, o
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
